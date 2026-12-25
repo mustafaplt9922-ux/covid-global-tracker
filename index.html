@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COVID-19 Küresel İzleyici</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f7fb;
+      color: #1f2937;
+    }
+    header {
+      background: #0f172a;
+      color: #fff;
+      padding: 28px 20px;
+      text-align: center;
+    }
+    main {
+      max-width: 860px;
+      margin: 28px auto;
+      padding: 0 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      color: #475569;
+    }
+    .card p {
+      margin: 0;
+      font-size: 26px;
+      font-weight: bold;
+      color: #0f172a;
+    }
+    .note {
+      background: #fff;
+      border-left: 4px solid #2563eb;
+      border-radius: 8px;
+      padding: 16px 20px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>COVID-19 Küresel Veri ve Sağlık Bilgi Platformu</h1>
+    <p>Temel bilgilendirme ve özet görünüm</p>
+  </header>
+  <main>
+    <div class="grid">
+      <div class="card">
+        <h2>Durum</h2>
+        <p>Aktif</p>
+      </div>
+      <div class="card">
+        <h2>Bölge</h2>
+        <p>Küresel</p>
+      </div>
+      <div class="card">
+        <h2>Kaynak</h2>
+        <p>DSÖ / Resmi</p>
+      </div>
+    </div>
+    <div class="note">
+      <strong>Bilgilendirme:</strong> Bu sayfa GitHub Pages üzerinden yayınlanan başlangıç sürümüdür. İlerleyen adımlarda güncel API verileri, ülke filtreleri ve grafikler eklenebilir.
+    </div>
+  </main>
+</body>
+</html>
