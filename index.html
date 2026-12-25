@@ -12,115 +12,85 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      background: linear-gradient(135deg, #2a0815, #5c0a23, #9d1538, #c92a54);
-      color: #fff;
+      background: linear-gradient(135deg, #2a0815, #7a1233, #c92a54);
+      color: #ffffff;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       text-align: center;
       padding: 24px 16px;
-      overflow-x: hidden;
-      position: relative;
+      gap: 14px;
     }
-    
-    /* Arka plan kalpleri */
-    .bg-hearts {
-      position: absolute;
-      top: 0; left: 0; width: 100%; height: 100%;
-      pointer-events: none;
-      z-index: 1;
-      overflow: hidden;
-    }
-    .floating-heart {
-      position: absolute;
-      color: rgba(255, 77, 121, 0.25);
-      font-size: 20px;
-      animation: floatUp 6s infinite linear;
-    }
-    @keyframes floatUp {
-      0% { transform: translateY(105vh) scale(0.8); opacity: 0; }
-      50% { opacity: 0.6; }
-      100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
-    }
-
-    .container {
-      position: relative;
-      z-index: 2;
-      max-width: 480px;
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
     h1 {
-      font-size: clamp(2.2rem, 7.5vw, 3.2rem);
-      font-weight: 800;
-      letter-spacing: 1px;
-      text-shadow: 0 0 15px rgba(255, 77, 121, 0.8), 0 0 30px rgba(255, 77, 121, 0.4);
-      margin-bottom: 8px;
+      font-size: clamp(2rem, 8vw, 3.2rem);
+      text-shadow: 0 0 18px rgba(255, 130, 170, 0.9);
     }
-
-    .heart {
-      display: inline-block;
-      color: #ff3366;
-      animation: beat 1.2s infinite;
-    }
-    @keyframes beat {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.25); }
-    }
-
     .subtitle {
       font-size: 1.2rem;
-      font-weight: 500;
       color: #ffe6ed;
-      margin-bottom: 4px;
-      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+      font-weight: 600;
     }
-
     .meaning {
       font-size: 1.05rem;
-      color: #ffb3c6;
-      margin-bottom: 24px;
+      color: #ffd1e0;
       font-style: italic;
+      margin-bottom: 6px;
     }
-
-    /* Fotoğraf Galerisi */
     .photos {
       display: flex;
-      gap: 14px;
+      gap: 12px;
       justify-content: center;
-      width: 100%;
-      margin-bottom: 26px;
+      flex-wrap: wrap;
+      margin: 6px 0 12px;
     }
-
-    .photo-card {
-      flex: 1;
-      max-width: 180px;
-      height: 230px;
-      border-radius: 18px;
-      overflow: hidden;
-      border: 3px solid rgba(255, 255, 255, 0.85);
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
-      transition: transform 0.3s ease;
-    }
-    .photo-card:hover {
-      transform: scale(1.04) rotate(1deg);
-    }
-    .photo-card img {
-      width: 100%;
-      height: 100%;
+    .photos img {
+      width: 155px;
+      height: 205px;
       object-fit: cover;
+      border-radius: 16px;
+      border: 3px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.4);
     }
-
     button {
-      background: linear-gradient(45deg, #ff3366, #ff6688);
+      background: #ff3366;
       color: #fff;
       border: none;
-      padding: 14px 36px;
-      font-size: 1.15rem;
+      padding: 14px 32px;
+      font-size: 1.1rem;
       font-weight: bold;
-      border-radius: 35px;
+      border-radius: 30px;
       cursor: pointer;
-      box-shadow: 0 8px 24px rgba(255, 
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    }
+    #message {
+      display: none;
+      max-width: 420px;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 18px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
 
-    
+  <h1>Mustafa ❤️ Sabriye</h1>
+  <p class="subtitle">Seni çok seviyorum kadınimmm</p>
+  <p class="meaning">Hayatımın anlamı...</p>
+
+  <div class="photos">
+    <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&q=80&w=500" alt="Aşk 1">
+    <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&q=80&w=500" alt="Aşk 2">
+  </div>
+
+  <button type="button" onclick="document.getElementById('message').style.display='block'; this.style.display='none';">
+    Sürprizi Aç 💌
+  </button>
+
+  <div id="message">
+    <strong>Canım Sevgilim Sabriye,</strong><br><br>
+    Seni çok seviyorum kadınimmm. Sen benim hayatımın anlamı, en güzel şansımsın. İyi ki varsın, iyi ki benimlesin. ❤️
+  </div>
+
+</body>
+</html>
